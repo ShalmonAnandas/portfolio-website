@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "buildCommand": "",
+  "outputDirectory": "web",
+  "redirects": [{ "source": "/blog", "destination": "https://www.shalmon.blog/", "permanent": false }]
+}
